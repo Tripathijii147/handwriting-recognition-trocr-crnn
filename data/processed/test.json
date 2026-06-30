@@ -1,0 +1,3460 @@
+[
+  {
+    "id": "a01-000u-00-00",
+    "img_file": "test/images/a01-000u-00-00.png",
+    "transcript": "A",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-01",
+    "img_file": "test/images/a01-000u-00-01.png",
+    "transcript": "MOVE",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-02",
+    "img_file": "test/images/a01-000u-00-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-03",
+    "img_file": "test/images/a01-000u-00-03.png",
+    "transcript": "stop",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-04",
+    "img_file": "test/images/a01-000u-00-04.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-05",
+    "img_file": "test/images/a01-000u-00-05.png",
+    "transcript": "Gaitskell",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-00-06",
+    "img_file": "test/images/a01-000u-00-06.png",
+    "transcript": "from",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-00",
+    "img_file": "test/images/a01-000u-01-00.png",
+    "transcript": "nominating",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-01",
+    "img_file": "test/images/a01-000u-01-01.png",
+    "transcript": "any",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-02",
+    "img_file": "test/images/a01-000u-01-02.png",
+    "transcript": "more",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-03",
+    "img_file": "test/images/a01-000u-01-03.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-04",
+    "img_file": "test/images/a01-000u-01-04.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-01-05",
+    "img_file": "test/images/a01-000u-01-05.png",
+    "transcript": "Peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-00",
+    "img_file": "test/images/a01-000u-02-00.png",
+    "transcript": "is",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-01",
+    "img_file": "test/images/a01-000u-02-01.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-02",
+    "img_file": "test/images/a01-000u-02-02.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-03",
+    "img_file": "test/images/a01-000u-02-03.png",
+    "transcript": "made",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-04",
+    "img_file": "test/images/a01-000u-02-04.png",
+    "transcript": "at",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-05",
+    "img_file": "test/images/a01-000u-02-05.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-06",
+    "img_file": "test/images/a01-000u-02-06.png",
+    "transcript": "meeting",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-07",
+    "img_file": "test/images/a01-000u-02-07.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-02-08",
+    "img_file": "test/images/a01-000u-02-08.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-00",
+    "img_file": "test/images/a01-000u-04-00.png",
+    "transcript": "put",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-01",
+    "img_file": "test/images/a01-000u-04-01.png",
+    "transcript": "down",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-02",
+    "img_file": "test/images/a01-000u-04-02.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-03",
+    "img_file": "test/images/a01-000u-04-03.png",
+    "transcript": "resolution",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-04",
+    "img_file": "test/images/a01-000u-04-04.png",
+    "transcript": "on",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-05",
+    "img_file": "test/images/a01-000u-04-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-04-06",
+    "img_file": "test/images/a01-000u-04-06.png",
+    "transcript": "subject",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-00",
+    "img_file": "test/images/a01-000u-06-00.png",
+    "transcript": "Griffiths",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-01",
+    "img_file": "test/images/a01-000u-06-01.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-02",
+    "img_file": "test/images/a01-000u-06-02.png",
+    "transcript": "M P",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-03",
+    "img_file": "test/images/a01-000u-06-03.png",
+    "transcript": "for",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-04",
+    "img_file": "test/images/a01-000u-06-04.png",
+    "transcript": "Manchester",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-05",
+    "img_file": "test/images/a01-000u-06-05.png",
+    "transcript": "Exchange",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000u-06-06",
+    "img_file": "test/images/a01-000u-06-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-00",
+    "img_file": "test/images/a01-000x-00-00.png",
+    "transcript": "A",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-01",
+    "img_file": "test/images/a01-000x-00-01.png",
+    "transcript": "MOVE",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-02",
+    "img_file": "test/images/a01-000x-00-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-03",
+    "img_file": "test/images/a01-000x-00-03.png",
+    "transcript": "stop",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-04",
+    "img_file": "test/images/a01-000x-00-04.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-05",
+    "img_file": "test/images/a01-000x-00-05.png",
+    "transcript": "Gaitskell",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-06",
+    "img_file": "test/images/a01-000x-00-06.png",
+    "transcript": "from",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-00-07",
+    "img_file": "test/images/a01-000x-00-07.png",
+    "transcript": "nominating",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-00",
+    "img_file": "test/images/a01-000x-01-00.png",
+    "transcript": "any",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-01",
+    "img_file": "test/images/a01-000x-01-01.png",
+    "transcript": "more",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-02",
+    "img_file": "test/images/a01-000x-01-02.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-03",
+    "img_file": "test/images/a01-000x-01-03.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-04",
+    "img_file": "test/images/a01-000x-01-04.png",
+    "transcript": "Peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-05",
+    "img_file": "test/images/a01-000x-01-05.png",
+    "transcript": "is",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-06",
+    "img_file": "test/images/a01-000x-01-06.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-07",
+    "img_file": "test/images/a01-000x-01-07.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-08",
+    "img_file": "test/images/a01-000x-01-08.png",
+    "transcript": "made",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-09",
+    "img_file": "test/images/a01-000x-01-09.png",
+    "transcript": "at",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-01-10",
+    "img_file": "test/images/a01-000x-01-10.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-00",
+    "img_file": "test/images/a01-000x-02-00.png",
+    "transcript": "meeting",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-01",
+    "img_file": "test/images/a01-000x-02-01.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-02",
+    "img_file": "test/images/a01-000x-02-02.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-03",
+    "img_file": "test/images/a01-000x-02-03.png",
+    "transcript": "0M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-04",
+    "img_file": "test/images/a01-000x-02-04.png",
+    "transcript": "tomorrow",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-05",
+    "img_file": "test/images/a01-000x-02-05.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-06",
+    "img_file": "test/images/a01-000x-02-06.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-02-07",
+    "img_file": "test/images/a01-000x-02-07.png",
+    "transcript": "Michael",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-00",
+    "img_file": "test/images/a01-000x-03-00.png",
+    "transcript": "Foot",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-01",
+    "img_file": "test/images/a01-000x-03-01.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-02",
+    "img_file": "test/images/a01-000x-03-02.png",
+    "transcript": "put",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-03",
+    "img_file": "test/images/a01-000x-03-03.png",
+    "transcript": "down",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-04",
+    "img_file": "test/images/a01-000x-03-04.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-05",
+    "img_file": "test/images/a01-000x-03-05.png",
+    "transcript": "resolution",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-06",
+    "img_file": "test/images/a01-000x-03-06.png",
+    "transcript": "on",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-07",
+    "img_file": "test/images/a01-000x-03-07.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-03-08",
+    "img_file": "test/images/a01-000x-03-08.png",
+    "transcript": "subject",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-00",
+    "img_file": "test/images/a01-000x-04-00.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-01",
+    "img_file": "test/images/a01-000x-04-01.png",
+    "transcript": "he",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-02",
+    "img_file": "test/images/a01-000x-04-02.png",
+    "transcript": "is",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-03",
+    "img_file": "test/images/a01-000x-04-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-04",
+    "img_file": "test/images/a01-000x-04-04.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-05",
+    "img_file": "test/images/a01-000x-04-05.png",
+    "transcript": "backed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-06",
+    "img_file": "test/images/a01-000x-04-06.png",
+    "transcript": "by",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-07",
+    "img_file": "test/images/a01-000x-04-07.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-08",
+    "img_file": "test/images/a01-000x-04-08.png",
+    "transcript": "Will",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-09",
+    "img_file": "test/images/a01-000x-04-09.png",
+    "transcript": "Griffiths",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-04-10",
+    "img_file": "test/images/a01-000x-04-10.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-05-00",
+    "img_file": "test/images/a01-000x-05-00.png",
+    "transcript": "0M P",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-05-01",
+    "img_file": "test/images/a01-000x-05-01.png",
+    "transcript": "for",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-05-02",
+    "img_file": "test/images/a01-000x-05-02.png",
+    "transcript": "Manchester",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-05-03",
+    "img_file": "test/images/a01-000x-05-03.png",
+    "transcript": "Exchange",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-000x-05-04",
+    "img_file": "test/images/a01-000x-05-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-00",
+    "img_file": "test/images/a01-003-00-00.png",
+    "transcript": "Though",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-01",
+    "img_file": "test/images/a01-003-00-01.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-02",
+    "img_file": "test/images/a01-003-00-02.png",
+    "transcript": "may",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-03",
+    "img_file": "test/images/a01-003-00-03.png",
+    "transcript": "gather",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-04",
+    "img_file": "test/images/a01-003-00-04.png",
+    "transcript": "some",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-05",
+    "img_file": "test/images/a01-003-00-05.png",
+    "transcript": "Left-wing",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-06",
+    "img_file": "test/images/a01-003-00-06.png",
+    "transcript": "support",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-07",
+    "img_file": "test/images/a01-003-00-07.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-00-08",
+    "img_file": "test/images/a01-003-00-08.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-00",
+    "img_file": "test/images/a01-003-01-00.png",
+    "transcript": "large",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-01",
+    "img_file": "test/images/a01-003-01-01.png",
+    "transcript": "majority",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-02",
+    "img_file": "test/images/a01-003-01-02.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-03",
+    "img_file": "test/images/a01-003-01-03.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-04",
+    "img_file": "test/images/a01-003-01-04.png",
+    "transcript": "M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-05",
+    "img_file": "test/images/a01-003-01-05.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-06",
+    "img_file": "test/images/a01-003-01-06.png",
+    "transcript": "likely",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-01-07",
+    "img_file": "test/images/a01-003-01-07.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-00",
+    "img_file": "test/images/a01-003-02-00.png",
+    "transcript": "turn",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-01",
+    "img_file": "test/images/a01-003-02-01.png",
+    "transcript": "down",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-02",
+    "img_file": "test/images/a01-003-02-02.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-03",
+    "img_file": "test/images/a01-003-02-03.png",
+    "transcript": "Foot-Griffiths",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-04",
+    "img_file": "test/images/a01-003-02-04.png",
+    "transcript": "resolution",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-05",
+    "img_file": "test/images/a01-003-02-05.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-02-06",
+    "img_file": "test/images/a01-003-02-06.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-00",
+    "img_file": "test/images/a01-003-03-00.png",
+    "transcript": "Foot's",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-01",
+    "img_file": "test/images/a01-003-03-01.png",
+    "transcript": "line",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-02",
+    "img_file": "test/images/a01-003-03-02.png",
+    "transcript": "will",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-03",
+    "img_file": "test/images/a01-003-03-03.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-04",
+    "img_file": "test/images/a01-003-03-04.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-05",
+    "img_file": "test/images/a01-003-03-05.png",
+    "transcript": "as",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-06",
+    "img_file": "test/images/a01-003-03-06.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-03-07",
+    "img_file": "test/images/a01-003-03-07.png",
+    "transcript": "M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-00",
+    "img_file": "test/images/a01-003-04-00.png",
+    "transcript": "opposed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-01",
+    "img_file": "test/images/a01-003-04-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-02",
+    "img_file": "test/images/a01-003-04-02.png",
+    "transcript": "Government",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-03",
+    "img_file": "test/images/a01-003-04-03.png",
+    "transcript": "Bill",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-04",
+    "img_file": "test/images/a01-003-04-04.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-04-05",
+    "img_file": "test/images/a01-003-04-05.png",
+    "transcript": "brought",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-00",
+    "img_file": "test/images/a01-003-05-00.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-01",
+    "img_file": "test/images/a01-003-05-01.png",
+    "transcript": "peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-02",
+    "img_file": "test/images/a01-003-05-02.png",
+    "transcript": "into",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-03",
+    "img_file": "test/images/a01-003-05-03.png",
+    "transcript": "existence",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-04",
+    "img_file": "test/images/a01-003-05-04.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-05",
+    "img_file": "test/images/a01-003-05-05.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-06",
+    "img_file": "test/images/a01-003-05-06.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-05-07",
+    "img_file": "test/images/a01-003-05-07.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-00",
+    "img_file": "test/images/a01-003-06-00.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-01",
+    "img_file": "test/images/a01-003-06-01.png",
+    "transcript": "put",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-02",
+    "img_file": "test/images/a01-003-06-02.png",
+    "transcript": "forward",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-03",
+    "img_file": "test/images/a01-003-06-03.png",
+    "transcript": "nominees",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-04",
+    "img_file": "test/images/a01-003-06-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-05",
+    "img_file": "test/images/a01-003-06-05.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-06-06",
+    "img_file": "test/images/a01-003-06-06.png",
+    "transcript": "believes",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-00",
+    "img_file": "test/images/a01-003-07-00.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-01",
+    "img_file": "test/images/a01-003-07-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-02",
+    "img_file": "test/images/a01-003-07-02.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-03",
+    "img_file": "test/images/a01-003-07-03.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-04",
+    "img_file": "test/images/a01-003-07-04.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-05",
+    "img_file": "test/images/a01-003-07-05.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-06",
+    "img_file": "test/images/a01-003-07-06.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-07-07",
+    "img_file": "test/images/a01-003-07-07.png",
+    "transcript": "abolished",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-00",
+    "img_file": "test/images/a01-003-08-00.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-01",
+    "img_file": "test/images/a01-003-08-01.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-02",
+    "img_file": "test/images/a01-003-08-02.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-03",
+    "img_file": "test/images/a01-003-08-03.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-04",
+    "img_file": "test/images/a01-003-08-04.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-05",
+    "img_file": "test/images/a01-003-08-05.png",
+    "transcript": "take",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-06",
+    "img_file": "test/images/a01-003-08-06.png",
+    "transcript": "any",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-08-07",
+    "img_file": "test/images/a01-003-08-07.png",
+    "transcript": "steps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-10-00",
+    "img_file": "test/images/a01-003-10-00.png",
+    "transcript": "institution",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003-10-01",
+    "img_file": "test/images/a01-003-10-01.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-00",
+    "img_file": "test/images/a01-003u-00-00.png",
+    "transcript": "Though",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-01",
+    "img_file": "test/images/a01-003u-00-01.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-02",
+    "img_file": "test/images/a01-003u-00-02.png",
+    "transcript": "may",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-03",
+    "img_file": "test/images/a01-003u-00-03.png",
+    "transcript": "gather",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-04",
+    "img_file": "test/images/a01-003u-00-04.png",
+    "transcript": "some",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-00-05",
+    "img_file": "test/images/a01-003u-00-05.png",
+    "transcript": "Left-wing",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-00",
+    "img_file": "test/images/a01-003u-01-00.png",
+    "transcript": "support",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-01",
+    "img_file": "test/images/a01-003u-01-01.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-02",
+    "img_file": "test/images/a01-003u-01-02.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-03",
+    "img_file": "test/images/a01-003u-01-03.png",
+    "transcript": "large",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-04",
+    "img_file": "test/images/a01-003u-01-04.png",
+    "transcript": "majority",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-05",
+    "img_file": "test/images/a01-003u-01-05.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-01-06",
+    "img_file": "test/images/a01-003u-01-06.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-00",
+    "img_file": "test/images/a01-003u-02-00.png",
+    "transcript": "M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-01",
+    "img_file": "test/images/a01-003u-02-01.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-02",
+    "img_file": "test/images/a01-003u-02-02.png",
+    "transcript": "likely",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-03",
+    "img_file": "test/images/a01-003u-02-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-04",
+    "img_file": "test/images/a01-003u-02-04.png",
+    "transcript": "turn",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-05",
+    "img_file": "test/images/a01-003u-02-05.png",
+    "transcript": "down",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-06",
+    "img_file": "test/images/a01-003u-02-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-02-07",
+    "img_file": "test/images/a01-003u-02-07.png",
+    "transcript": "Foot-",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-00",
+    "img_file": "test/images/a01-003u-04-00.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-01",
+    "img_file": "test/images/a01-003u-04-01.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-02",
+    "img_file": "test/images/a01-003u-04-02.png",
+    "transcript": "as",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-03",
+    "img_file": "test/images/a01-003u-04-03.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-04",
+    "img_file": "test/images/a01-003u-04-04.png",
+    "transcript": "M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-05",
+    "img_file": "test/images/a01-003u-04-05.png",
+    "transcript": "opposed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-04-06",
+    "img_file": "test/images/a01-003u-04-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-00",
+    "img_file": "test/images/a01-003u-05-00.png",
+    "transcript": "Government",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-01",
+    "img_file": "test/images/a01-003u-05-01.png",
+    "transcript": "Bill",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-02",
+    "img_file": "test/images/a01-003u-05-02.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-03",
+    "img_file": "test/images/a01-003u-05-03.png",
+    "transcript": "brought",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-04",
+    "img_file": "test/images/a01-003u-05-04.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-05-05",
+    "img_file": "test/images/a01-003u-05-05.png",
+    "transcript": "peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-00",
+    "img_file": "test/images/a01-003u-06-00.png",
+    "transcript": "into",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-01",
+    "img_file": "test/images/a01-003u-06-01.png",
+    "transcript": "existence",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-02",
+    "img_file": "test/images/a01-003u-06-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-03",
+    "img_file": "test/images/a01-003u-06-03.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-04",
+    "img_file": "test/images/a01-003u-06-04.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-05",
+    "img_file": "test/images/a01-003u-06-05.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-06",
+    "img_file": "test/images/a01-003u-06-06.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-06-07",
+    "img_file": "test/images/a01-003u-06-07.png",
+    "transcript": "put",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-00",
+    "img_file": "test/images/a01-003u-07-00.png",
+    "transcript": "forward",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-01",
+    "img_file": "test/images/a01-003u-07-01.png",
+    "transcript": "nominees",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-02",
+    "img_file": "test/images/a01-003u-07-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-03",
+    "img_file": "test/images/a01-003u-07-03.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-04",
+    "img_file": "test/images/a01-003u-07-04.png",
+    "transcript": "believes",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-05",
+    "img_file": "test/images/a01-003u-07-05.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-07-06",
+    "img_file": "test/images/a01-003u-07-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-00",
+    "img_file": "test/images/a01-003u-08-00.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-01",
+    "img_file": "test/images/a01-003u-08-01.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-02",
+    "img_file": "test/images/a01-003u-08-02.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-03",
+    "img_file": "test/images/a01-003u-08-03.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-04",
+    "img_file": "test/images/a01-003u-08-04.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-05",
+    "img_file": "test/images/a01-003u-08-05.png",
+    "transcript": "abolished",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-08-06",
+    "img_file": "test/images/a01-003u-08-06.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-00",
+    "img_file": "test/images/a01-003u-09-00.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-01",
+    "img_file": "test/images/a01-003u-09-01.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-02",
+    "img_file": "test/images/a01-003u-09-02.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-03",
+    "img_file": "test/images/a01-003u-09-03.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-04",
+    "img_file": "test/images/a01-003u-09-04.png",
+    "transcript": "take",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-05",
+    "img_file": "test/images/a01-003u-09-05.png",
+    "transcript": "any",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-09-06",
+    "img_file": "test/images/a01-003u-09-06.png",
+    "transcript": "steps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-00",
+    "img_file": "test/images/a01-003u-10-00.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-01",
+    "img_file": "test/images/a01-003u-10-01.png",
+    "transcript": "would",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-02",
+    "img_file": "test/images/a01-003u-10-02.png",
+    "transcript": "appear",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-03",
+    "img_file": "test/images/a01-003u-10-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-04",
+    "img_file": "test/images/a01-003u-10-04.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-05",
+    "img_file": "test/images/a01-003u-10-05.png",
+    "transcript": "prop",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-06",
+    "img_file": "test/images/a01-003u-10-06.png",
+    "transcript": "up",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-07",
+    "img_file": "test/images/a01-003u-10-07.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-08",
+    "img_file": "test/images/a01-003u-10-08.png",
+    "transcript": "an",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003u-10-09",
+    "img_file": "test/images/a01-003u-10-09.png",
+    "transcript": "out-",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-00",
+    "img_file": "test/images/a01-003x-01-00.png",
+    "transcript": "large",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-01",
+    "img_file": "test/images/a01-003x-01-01.png",
+    "transcript": "majority",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-02",
+    "img_file": "test/images/a01-003x-01-02.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-03",
+    "img_file": "test/images/a01-003x-01-03.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-04",
+    "img_file": "test/images/a01-003x-01-04.png",
+    "transcript": "0M Ps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-05",
+    "img_file": "test/images/a01-003x-01-05.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-06",
+    "img_file": "test/images/a01-003x-01-06.png",
+    "transcript": "likely",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-07",
+    "img_file": "test/images/a01-003x-01-07.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-01-08",
+    "img_file": "test/images/a01-003x-01-08.png",
+    "transcript": "turn",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-00",
+    "img_file": "test/images/a01-003x-04-00.png",
+    "transcript": "ment",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-01",
+    "img_file": "test/images/a01-003x-04-01.png",
+    "transcript": "Bill",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-02",
+    "img_file": "test/images/a01-003x-04-02.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-03",
+    "img_file": "test/images/a01-003x-04-03.png",
+    "transcript": "brought",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-04",
+    "img_file": "test/images/a01-003x-04-04.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-05",
+    "img_file": "test/images/a01-003x-04-05.png",
+    "transcript": "peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-06",
+    "img_file": "test/images/a01-003x-04-06.png",
+    "transcript": "into",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-07",
+    "img_file": "test/images/a01-003x-04-07.png",
+    "transcript": "existence",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-08",
+    "img_file": "test/images/a01-003x-04-08.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-04-09",
+    "img_file": "test/images/a01-003x-04-09.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-00",
+    "img_file": "test/images/a01-003x-05-00.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-01",
+    "img_file": "test/images/a01-003x-05-01.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-02",
+    "img_file": "test/images/a01-003x-05-02.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-03",
+    "img_file": "test/images/a01-003x-05-03.png",
+    "transcript": "put",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-04",
+    "img_file": "test/images/a01-003x-05-04.png",
+    "transcript": "forward",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-05",
+    "img_file": "test/images/a01-003x-05-05.png",
+    "transcript": "nominees",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-06",
+    "img_file": "test/images/a01-003x-05-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-07",
+    "img_file": "test/images/a01-003x-05-07.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-05-08",
+    "img_file": "test/images/a01-003x-05-08.png",
+    "transcript": "believes",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-00",
+    "img_file": "test/images/a01-003x-06-00.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-01",
+    "img_file": "test/images/a01-003x-06-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-02",
+    "img_file": "test/images/a01-003x-06-02.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-03",
+    "img_file": "test/images/a01-003x-06-03.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-04",
+    "img_file": "test/images/a01-003x-06-04.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-05",
+    "img_file": "test/images/a01-003x-06-05.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-06",
+    "img_file": "test/images/a01-003x-06-06.png",
+    "transcript": "be",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-07",
+    "img_file": "test/images/a01-003x-06-07.png",
+    "transcript": "abolished",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-06-08",
+    "img_file": "test/images/a01-003x-06-08.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-00",
+    "img_file": "test/images/a01-003x-07-00.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-01",
+    "img_file": "test/images/a01-003x-07-01.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-02",
+    "img_file": "test/images/a01-003x-07-02.png",
+    "transcript": "should",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-03",
+    "img_file": "test/images/a01-003x-07-03.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-04",
+    "img_file": "test/images/a01-003x-07-04.png",
+    "transcript": "take",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-05",
+    "img_file": "test/images/a01-003x-07-05.png",
+    "transcript": "any",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-06",
+    "img_file": "test/images/a01-003x-07-06.png",
+    "transcript": "steps",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-07",
+    "img_file": "test/images/a01-003x-07-07.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-07-08",
+    "img_file": "test/images/a01-003x-07-08.png",
+    "transcript": "would",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-00",
+    "img_file": "test/images/a01-003x-08-00.png",
+    "transcript": "appear",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-01",
+    "img_file": "test/images/a01-003x-08-01.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-02",
+    "img_file": "test/images/a01-003x-08-02.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-03",
+    "img_file": "test/images/a01-003x-08-03.png",
+    "transcript": "prop",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-04",
+    "img_file": "test/images/a01-003x-08-04.png",
+    "transcript": "up",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-05",
+    "img_file": "test/images/a01-003x-08-05.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-06",
+    "img_file": "test/images/a01-003x-08-06.png",
+    "transcript": "an",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-07",
+    "img_file": "test/images/a01-003x-08-07.png",
+    "transcript": "out-dated",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-08",
+    "img_file": "test/images/a01-003x-08-08.png",
+    "transcript": "institution",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-003x-08-09",
+    "img_file": "test/images/a01-003x-08-09.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-00",
+    "img_file": "test/images/a01-007-00-00.png",
+    "transcript": "Since",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-01",
+    "img_file": "test/images/a01-007-00-01.png",
+    "transcript": "1958",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-02",
+    "img_file": "test/images/a01-007-00-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-03",
+    "img_file": "test/images/a01-007-00-03.png",
+    "transcript": "13",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-04",
+    "img_file": "test/images/a01-007-00-04.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-05",
+    "img_file": "test/images/a01-007-00-05.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-06",
+    "img_file": "test/images/a01-007-00-06.png",
+    "transcript": "Peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-00-07",
+    "img_file": "test/images/a01-007-00-07.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-00",
+    "img_file": "test/images/a01-007-01-00.png",
+    "transcript": "Peeresses",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-01",
+    "img_file": "test/images/a01-007-01-01.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-02",
+    "img_file": "test/images/a01-007-01-02.png",
+    "transcript": "been",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-03",
+    "img_file": "test/images/a01-007-01-03.png",
+    "transcript": "created",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-04",
+    "img_file": "test/images/a01-007-01-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-05",
+    "img_file": "test/images/a01-007-01-05.png",
+    "transcript": "Most",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-01-06",
+    "img_file": "test/images/a01-007-01-06.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-00",
+    "img_file": "test/images/a01-007-02-00.png",
+    "transcript": "sentiment",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-01",
+    "img_file": "test/images/a01-007-02-01.png",
+    "transcript": "would",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-02",
+    "img_file": "test/images/a01-007-02-02.png",
+    "transcript": "#",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-03",
+    "img_file": "test/images/a01-007-02-03.png",
+    "transcript": "still",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-04",
+    "img_file": "test/images/a01-007-02-04.png",
+    "transcript": "favour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-05",
+    "img_file": "test/images/a01-007-02-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-02-06",
+    "img_file": "test/images/a01-007-02-06.png",
+    "transcript": "abolition",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-00",
+    "img_file": "test/images/a01-007-03-00.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-01",
+    "img_file": "test/images/a01-007-03-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-02",
+    "img_file": "test/images/a01-007-03-02.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-03",
+    "img_file": "test/images/a01-007-03-03.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-04",
+    "img_file": "test/images/a01-007-03-04.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-05",
+    "img_file": "test/images/a01-007-03-05.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-06",
+    "img_file": "test/images/a01-007-03-06.png",
+    "transcript": "but",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-07",
+    "img_file": "test/images/a01-007-03-07.png",
+    "transcript": "while",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-08",
+    "img_file": "test/images/a01-007-03-08.png",
+    "transcript": "it",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-03-09",
+    "img_file": "test/images/a01-007-03-09.png",
+    "transcript": "remains",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-00",
+    "img_file": "test/images/a01-007-04-00.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-01",
+    "img_file": "test/images/a01-007-04-01.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-02",
+    "img_file": "test/images/a01-007-04-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-03",
+    "img_file": "test/images/a01-007-04-03.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-04",
+    "img_file": "test/images/a01-007-04-04.png",
+    "transcript": "an",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-05",
+    "img_file": "test/images/a01-007-04-05.png",
+    "transcript": "adequate",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-06",
+    "img_file": "test/images/a01-007-04-06.png",
+    "transcript": "number",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-04-07",
+    "img_file": "test/images/a01-007-04-07.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-00",
+    "img_file": "test/images/a01-007-05-00.png",
+    "transcript": "members",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-01",
+    "img_file": "test/images/a01-007-05-01.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-02",
+    "img_file": "test/images/a01-007-05-02.png",
+    "transcript": "THE",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-03",
+    "img_file": "test/images/a01-007-05-03.png",
+    "transcript": "two",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-04",
+    "img_file": "test/images/a01-007-05-04.png",
+    "transcript": "rival",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-05",
+    "img_file": "test/images/a01-007-05-05.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-05-06",
+    "img_file": "test/images/a01-007-05-06.png",
+    "transcript": "Nationalist",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-00",
+    "img_file": "test/images/a01-007-06-00.png",
+    "transcript": "Parties",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-01",
+    "img_file": "test/images/a01-007-06-01.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-02",
+    "img_file": "test/images/a01-007-06-02.png",
+    "transcript": "Northern",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-03",
+    "img_file": "test/images/a01-007-06-03.png",
+    "transcript": "Rhodesia",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-04",
+    "img_file": "test/images/a01-007-06-04.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-05",
+    "img_file": "test/images/a01-007-06-05.png",
+    "transcript": "agreed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-06-06",
+    "img_file": "test/images/a01-007-06-06.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-00",
+    "img_file": "test/images/a01-007-07-00.png",
+    "transcript": "get",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-01",
+    "img_file": "test/images/a01-007-07-01.png",
+    "transcript": "together",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-02",
+    "img_file": "test/images/a01-007-07-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-03",
+    "img_file": "test/images/a01-007-07-03.png",
+    "transcript": "face",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-04",
+    "img_file": "test/images/a01-007-07-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-05",
+    "img_file": "test/images/a01-007-07-05.png",
+    "transcript": "challenge",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-06",
+    "img_file": "test/images/a01-007-07-06.png",
+    "transcript": "from",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-07-07",
+    "img_file": "test/images/a01-007-07-07.png",
+    "transcript": "Sir",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-00",
+    "img_file": "test/images/a01-007-08-00.png",
+    "transcript": "Roy",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-01",
+    "img_file": "test/images/a01-007-08-01.png",
+    "transcript": "Welensky",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-02",
+    "img_file": "test/images/a01-007-08-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-03",
+    "img_file": "test/images/a01-007-08-03.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-04",
+    "img_file": "test/images/a01-007-08-04.png",
+    "transcript": "Federal",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-05",
+    "img_file": "test/images/a01-007-08-05.png",
+    "transcript": "Premier",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007-08-06",
+    "img_file": "test/images/a01-007-08-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-00",
+    "img_file": "test/images/a01-007u-00-00.png",
+    "transcript": "Since",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-01",
+    "img_file": "test/images/a01-007u-00-01.png",
+    "transcript": "1958",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-02",
+    "img_file": "test/images/a01-007u-00-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-03",
+    "img_file": "test/images/a01-007u-00-03.png",
+    "transcript": "13",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-04",
+    "img_file": "test/images/a01-007u-00-04.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-05",
+    "img_file": "test/images/a01-007u-00-05.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-06",
+    "img_file": "test/images/a01-007u-00-06.png",
+    "transcript": "Peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-00-07",
+    "img_file": "test/images/a01-007u-00-07.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-00",
+    "img_file": "test/images/a01-007u-01-00.png",
+    "transcript": "Peeresses",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-01",
+    "img_file": "test/images/a01-007u-01-01.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-02",
+    "img_file": "test/images/a01-007u-01-02.png",
+    "transcript": "been",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-03",
+    "img_file": "test/images/a01-007u-01-03.png",
+    "transcript": "created",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-04",
+    "img_file": "test/images/a01-007u-01-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-05",
+    "img_file": "test/images/a01-007u-01-05.png",
+    "transcript": "Most",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-01-06",
+    "img_file": "test/images/a01-007u-01-06.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-00",
+    "img_file": "test/images/a01-007u-02-00.png",
+    "transcript": "sentiment",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-01",
+    "img_file": "test/images/a01-007u-02-01.png",
+    "transcript": "would",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-02",
+    "img_file": "test/images/a01-007u-02-02.png",
+    "transcript": "still",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-03",
+    "img_file": "test/images/a01-007u-02-03.png",
+    "transcript": "favour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-04",
+    "img_file": "test/images/a01-007u-02-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-02-05",
+    "img_file": "test/images/a01-007u-02-05.png",
+    "transcript": "abolition",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-00",
+    "img_file": "test/images/a01-007u-03-00.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-01",
+    "img_file": "test/images/a01-007u-03-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-02",
+    "img_file": "test/images/a01-007u-03-02.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-03",
+    "img_file": "test/images/a01-007u-03-03.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-04",
+    "img_file": "test/images/a01-007u-03-04.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-05",
+    "img_file": "test/images/a01-007u-03-05.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-06",
+    "img_file": "test/images/a01-007u-03-06.png",
+    "transcript": "but",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-07",
+    "img_file": "test/images/a01-007u-03-07.png",
+    "transcript": "while",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-08",
+    "img_file": "test/images/a01-007u-03-08.png",
+    "transcript": "it",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-03-09",
+    "img_file": "test/images/a01-007u-03-09.png",
+    "transcript": "remains",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-00",
+    "img_file": "test/images/a01-007u-04-00.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-01",
+    "img_file": "test/images/a01-007u-04-01.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-02",
+    "img_file": "test/images/a01-007u-04-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-03",
+    "img_file": "test/images/a01-007u-04-03.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-04",
+    "img_file": "test/images/a01-007u-04-04.png",
+    "transcript": "an",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-05",
+    "img_file": "test/images/a01-007u-04-05.png",
+    "transcript": "adequate",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-04-06",
+    "img_file": "test/images/a01-007u-04-06.png",
+    "transcript": "number",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-00",
+    "img_file": "test/images/a01-007u-05-00.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-01",
+    "img_file": "test/images/a01-007u-05-01.png",
+    "transcript": "members",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-02",
+    "img_file": "test/images/a01-007u-05-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-03",
+    "img_file": "test/images/a01-007u-05-03.png",
+    "transcript": "THE",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-04",
+    "img_file": "test/images/a01-007u-05-04.png",
+    "transcript": "two",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-05",
+    "img_file": "test/images/a01-007u-05-05.png",
+    "transcript": "rival",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-05-06",
+    "img_file": "test/images/a01-007u-05-06.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-06-00",
+    "img_file": "test/images/a01-007u-06-00.png",
+    "transcript": "Nationalist",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-06-01",
+    "img_file": "test/images/a01-007u-06-01.png",
+    "transcript": "Parties",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-06-02",
+    "img_file": "test/images/a01-007u-06-02.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-06-03",
+    "img_file": "test/images/a01-007u-06-03.png",
+    "transcript": "Northern",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-06-04",
+    "img_file": "test/images/a01-007u-06-04.png",
+    "transcript": "Rhodesia",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-00",
+    "img_file": "test/images/a01-007u-07-00.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-01",
+    "img_file": "test/images/a01-007u-07-01.png",
+    "transcript": "agreed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-02",
+    "img_file": "test/images/a01-007u-07-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-03",
+    "img_file": "test/images/a01-007u-07-03.png",
+    "transcript": "get",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-04",
+    "img_file": "test/images/a01-007u-07-04.png",
+    "transcript": "together",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-05",
+    "img_file": "test/images/a01-007u-07-05.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-07-06",
+    "img_file": "test/images/a01-007u-07-06.png",
+    "transcript": "face",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-00",
+    "img_file": "test/images/a01-007u-08-00.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-01",
+    "img_file": "test/images/a01-007u-08-01.png",
+    "transcript": "challenge",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-02",
+    "img_file": "test/images/a01-007u-08-02.png",
+    "transcript": "from",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-03",
+    "img_file": "test/images/a01-007u-08-03.png",
+    "transcript": "Sir",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-04",
+    "img_file": "test/images/a01-007u-08-04.png",
+    "transcript": "Roy",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-05",
+    "img_file": "test/images/a01-007u-08-05.png",
+    "transcript": "Welensky",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-08-06",
+    "img_file": "test/images/a01-007u-08-06.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-09-00",
+    "img_file": "test/images/a01-007u-09-00.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-09-01",
+    "img_file": "test/images/a01-007u-09-01.png",
+    "transcript": "Federal",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-09-02",
+    "img_file": "test/images/a01-007u-09-02.png",
+    "transcript": "Premier",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007u-09-03",
+    "img_file": "test/images/a01-007u-09-03.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-00",
+    "img_file": "test/images/a01-007x-00-00.png",
+    "transcript": "Since",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-01",
+    "img_file": "test/images/a01-007x-00-01.png",
+    "transcript": "1958",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-02",
+    "img_file": "test/images/a01-007x-00-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-03",
+    "img_file": "test/images/a01-007x-00-03.png",
+    "transcript": "13",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-04",
+    "img_file": "test/images/a01-007x-00-04.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-05",
+    "img_file": "test/images/a01-007x-00-05.png",
+    "transcript": "life",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-06",
+    "img_file": "test/images/a01-007x-00-06.png",
+    "transcript": "Peers",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-07",
+    "img_file": "test/images/a01-007x-00-07.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-00-08",
+    "img_file": "test/images/a01-007x-00-08.png",
+    "transcript": "#",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-00",
+    "img_file": "test/images/a01-007x-01-00.png",
+    "transcript": "Peeresses",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-01",
+    "img_file": "test/images/a01-007x-01-01.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-02",
+    "img_file": "test/images/a01-007x-01-02.png",
+    "transcript": "been",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-03",
+    "img_file": "test/images/a01-007x-01-03.png",
+    "transcript": "created",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-04",
+    "img_file": "test/images/a01-007x-01-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-05",
+    "img_file": "test/images/a01-007x-01-05.png",
+    "transcript": "Most",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-06",
+    "img_file": "test/images/a01-007x-01-06.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-01-07",
+    "img_file": "test/images/a01-007x-01-07.png",
+    "transcript": "sentiment",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-00",
+    "img_file": "test/images/a01-007x-02-00.png",
+    "transcript": "would",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-01",
+    "img_file": "test/images/a01-007x-02-01.png",
+    "transcript": "still",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-02",
+    "img_file": "test/images/a01-007x-02-02.png",
+    "transcript": "favour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-03",
+    "img_file": "test/images/a01-007x-02-03.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-04",
+    "img_file": "test/images/a01-007x-02-04.png",
+    "transcript": "abolition",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-05",
+    "img_file": "test/images/a01-007x-02-05.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-06",
+    "img_file": "test/images/a01-007x-02-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-02-07",
+    "img_file": "test/images/a01-007x-02-07.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-00",
+    "img_file": "test/images/a01-007x-03-00.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-01",
+    "img_file": "test/images/a01-007x-03-01.png",
+    "transcript": "Lords",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-02",
+    "img_file": "test/images/a01-007x-03-02.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-03",
+    "img_file": "test/images/a01-007x-03-03.png",
+    "transcript": "but",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-04",
+    "img_file": "test/images/a01-007x-03-04.png",
+    "transcript": "while",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-05",
+    "img_file": "test/images/a01-007x-03-05.png",
+    "transcript": "it",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-06",
+    "img_file": "test/images/a01-007x-03-06.png",
+    "transcript": "remains",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-07",
+    "img_file": "test/images/a01-007x-03-07.png",
+    "transcript": "Labour",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-08",
+    "img_file": "test/images/a01-007x-03-08.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-03-09",
+    "img_file": "test/images/a01-007x-03-09.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-00",
+    "img_file": "test/images/a01-007x-04-00.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-01",
+    "img_file": "test/images/a01-007x-04-01.png",
+    "transcript": "an",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-02",
+    "img_file": "test/images/a01-007x-04-02.png",
+    "transcript": "adequate",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-03",
+    "img_file": "test/images/a01-007x-04-03.png",
+    "transcript": "number",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-04",
+    "img_file": "test/images/a01-007x-04-04.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-05",
+    "img_file": "test/images/a01-007x-04-05.png",
+    "transcript": "members",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-06",
+    "img_file": "test/images/a01-007x-04-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-04-07",
+    "img_file": "test/images/a01-007x-04-07.png",
+    "transcript": "THE",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-00",
+    "img_file": "test/images/a01-007x-05-00.png",
+    "transcript": "two",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-01",
+    "img_file": "test/images/a01-007x-05-01.png",
+    "transcript": "rival",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-02",
+    "img_file": "test/images/a01-007x-05-02.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-03",
+    "img_file": "test/images/a01-007x-05-03.png",
+    "transcript": "Nationalist",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-04",
+    "img_file": "test/images/a01-007x-05-04.png",
+    "transcript": "Parties",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-05",
+    "img_file": "test/images/a01-007x-05-05.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-05-06",
+    "img_file": "test/images/a01-007x-05-06.png",
+    "transcript": "Northern",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-00",
+    "img_file": "test/images/a01-007x-06-00.png",
+    "transcript": "Rhodesia",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-01",
+    "img_file": "test/images/a01-007x-06-01.png",
+    "transcript": "have",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-02",
+    "img_file": "test/images/a01-007x-06-02.png",
+    "transcript": "agreed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-03",
+    "img_file": "test/images/a01-007x-06-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-04",
+    "img_file": "test/images/a01-007x-06-04.png",
+    "transcript": "get",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-05",
+    "img_file": "test/images/a01-007x-06-05.png",
+    "transcript": "together",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-06",
+    "img_file": "test/images/a01-007x-06-06.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-07",
+    "img_file": "test/images/a01-007x-06-07.png",
+    "transcript": "face",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-06-08",
+    "img_file": "test/images/a01-007x-06-08.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-00",
+    "img_file": "test/images/a01-007x-07-00.png",
+    "transcript": "challenge",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-01",
+    "img_file": "test/images/a01-007x-07-01.png",
+    "transcript": "from",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-02",
+    "img_file": "test/images/a01-007x-07-02.png",
+    "transcript": "Sir",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-03",
+    "img_file": "test/images/a01-007x-07-03.png",
+    "transcript": "Roy",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-04",
+    "img_file": "test/images/a01-007x-07-04.png",
+    "transcript": "Welensky",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-05",
+    "img_file": "test/images/a01-007x-07-05.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-06",
+    "img_file": "test/images/a01-007x-07-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-07",
+    "img_file": "test/images/a01-007x-07-07.png",
+    "transcript": "Federal",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-08",
+    "img_file": "test/images/a01-007x-07-08.png",
+    "transcript": "Premier",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-007x-07-09",
+    "img_file": "test/images/a01-007x-07-09.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  }
+]

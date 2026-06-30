@@ -1,0 +1,1892 @@
+[
+  {
+    "id": "a01-020-00-00",
+    "img_file": "val/images/a01-020-00-00.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-01",
+    "img_file": "val/images/a01-020-00-01.png",
+    "transcript": "Macleod",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-02",
+    "img_file": "val/images/a01-020-00-02.png",
+    "transcript": "went",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-03",
+    "img_file": "val/images/a01-020-00-03.png",
+    "transcript": "on",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-04",
+    "img_file": "val/images/a01-020-00-04.png",
+    "transcript": "with",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-05",
+    "img_file": "val/images/a01-020-00-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-06",
+    "img_file": "val/images/a01-020-00-06.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-00-07",
+    "img_file": "val/images/a01-020-00-07.png",
+    "transcript": "at",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-00",
+    "img_file": "val/images/a01-020-01-00.png",
+    "transcript": "Lancaster",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-01",
+    "img_file": "val/images/a01-020-01-01.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-02",
+    "img_file": "val/images/a01-020-01-02.png",
+    "transcript": "despite",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-03",
+    "img_file": "val/images/a01-020-01-03.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-04",
+    "img_file": "val/images/a01-020-01-04.png",
+    "transcript": "crisis",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-05",
+    "img_file": "val/images/a01-020-01-05.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-01-06",
+    "img_file": "val/images/a01-020-01-06.png",
+    "transcript": "had",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-00",
+    "img_file": "val/images/a01-020-02-00.png",
+    "transcript": "blown",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-01",
+    "img_file": "val/images/a01-020-02-01.png",
+    "transcript": "up",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-02",
+    "img_file": "val/images/a01-020-02-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-03",
+    "img_file": "val/images/a01-020-02-03.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-04",
+    "img_file": "val/images/a01-020-02-04.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-05",
+    "img_file": "val/images/a01-020-02-05.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-06",
+    "img_file": "val/images/a01-020-02-06.png",
+    "transcript": "revealed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-07",
+    "img_file": "val/images/a01-020-02-07.png",
+    "transcript": "his",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-08",
+    "img_file": "val/images/a01-020-02-08.png",
+    "transcript": "full",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-02-09",
+    "img_file": "val/images/a01-020-02-09.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-00",
+    "img_file": "val/images/a01-020-03-00.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-01",
+    "img_file": "val/images/a01-020-03-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-02",
+    "img_file": "val/images/a01-020-03-02.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-03",
+    "img_file": "val/images/a01-020-03-03.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-04",
+    "img_file": "val/images/a01-020-03-04.png",
+    "transcript": "Liberals",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-05",
+    "img_file": "val/images/a01-020-03-05.png",
+    "transcript": "attending",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-06",
+    "img_file": "val/images/a01-020-03-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-03-07",
+    "img_file": "val/images/a01-020-03-07.png",
+    "transcript": "These",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-00",
+    "img_file": "val/images/a01-020-04-00.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-01",
+    "img_file": "val/images/a01-020-04-01.png",
+    "transcript": "do",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-02",
+    "img_file": "val/images/a01-020-04-02.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-03",
+    "img_file": "val/images/a01-020-04-03.png",
+    "transcript": "give",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-04",
+    "img_file": "val/images/a01-020-04-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-05",
+    "img_file": "val/images/a01-020-04-05.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-06",
+    "img_file": "val/images/a01-020-04-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-04-07",
+    "img_file": "val/images/a01-020-04-07.png",
+    "transcript": "overall",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-00",
+    "img_file": "val/images/a01-020-05-00.png",
+    "transcript": "majority",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-01",
+    "img_file": "val/images/a01-020-05-01.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-02",
+    "img_file": "val/images/a01-020-05-02.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-03",
+    "img_file": "val/images/a01-020-05-03.png",
+    "transcript": "seeking",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-04",
+    "img_file": "val/images/a01-020-05-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-05",
+    "img_file": "val/images/a01-020-05-05.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-05-06",
+    "img_file": "val/images/a01-020-05-06.png",
+    "transcript": "delegates",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-00",
+    "img_file": "val/images/a01-020-06-00.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-01",
+    "img_file": "val/images/a01-020-06-01.png",
+    "transcript": "studying",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-02",
+    "img_file": "val/images/a01-020-06-02.png",
+    "transcript": "them",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-03",
+    "img_file": "val/images/a01-020-06-03.png",
+    "transcript": "today",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-04",
+    "img_file": "val/images/a01-020-06-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-05",
+    "img_file": "val/images/a01-020-06-05.png",
+    "transcript": "The",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-06-06",
+    "img_file": "val/images/a01-020-06-06.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-00",
+    "img_file": "val/images/a01-020-07-00.png",
+    "transcript": "will",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-01",
+    "img_file": "val/images/a01-020-07-01.png",
+    "transcript": "meet",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-02",
+    "img_file": "val/images/a01-020-07-02.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-03",
+    "img_file": "val/images/a01-020-07-03.png",
+    "transcript": "discuss",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-04",
+    "img_file": "val/images/a01-020-07-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-05",
+    "img_file": "val/images/a01-020-07-05.png",
+    "transcript": "function",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-06",
+    "img_file": "val/images/a01-020-07-06.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-07-07",
+    "img_file": "val/images/a01-020-07-07.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-08-00",
+    "img_file": "val/images/a01-020-08-00.png",
+    "transcript": "proposed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-08-01",
+    "img_file": "val/images/a01-020-08-01.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-08-02",
+    "img_file": "val/images/a01-020-08-02.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-08-03",
+    "img_file": "val/images/a01-020-08-03.png",
+    "transcript": "Chiefs",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020-08-04",
+    "img_file": "val/images/a01-020-08-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-00",
+    "img_file": "val/images/a01-020u-00-00.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-01",
+    "img_file": "val/images/a01-020u-00-01.png",
+    "transcript": "Macleod",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-02",
+    "img_file": "val/images/a01-020u-00-02.png",
+    "transcript": "went",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-03",
+    "img_file": "val/images/a01-020u-00-03.png",
+    "transcript": "on",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-04",
+    "img_file": "val/images/a01-020u-00-04.png",
+    "transcript": "with",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-05",
+    "img_file": "val/images/a01-020u-00-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-00-06",
+    "img_file": "val/images/a01-020u-00-06.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-00",
+    "img_file": "val/images/a01-020u-01-00.png",
+    "transcript": "at",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-01",
+    "img_file": "val/images/a01-020u-01-01.png",
+    "transcript": "Lancaster",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-02",
+    "img_file": "val/images/a01-020u-01-02.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-03",
+    "img_file": "val/images/a01-020u-01-03.png",
+    "transcript": "despite",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-04",
+    "img_file": "val/images/a01-020u-01-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-01-05",
+    "img_file": "val/images/a01-020u-01-05.png",
+    "transcript": "crisis",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-00",
+    "img_file": "val/images/a01-020u-02-00.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-01",
+    "img_file": "val/images/a01-020u-02-01.png",
+    "transcript": "had",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-02",
+    "img_file": "val/images/a01-020u-02-02.png",
+    "transcript": "blown",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-03",
+    "img_file": "val/images/a01-020u-02-03.png",
+    "transcript": "up",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-04",
+    "img_file": "val/images/a01-020u-02-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-05",
+    "img_file": "val/images/a01-020u-02-05.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-06",
+    "img_file": "val/images/a01-020u-02-06.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-07",
+    "img_file": "val/images/a01-020u-02-07.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-02-08",
+    "img_file": "val/images/a01-020u-02-08.png",
+    "transcript": "revealed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-00",
+    "img_file": "val/images/a01-020u-03-00.png",
+    "transcript": "his",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-01",
+    "img_file": "val/images/a01-020u-03-01.png",
+    "transcript": "full",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-02",
+    "img_file": "val/images/a01-020u-03-02.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-03",
+    "img_file": "val/images/a01-020u-03-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-04",
+    "img_file": "val/images/a01-020u-03-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-05",
+    "img_file": "val/images/a01-020u-03-05.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-06",
+    "img_file": "val/images/a01-020u-03-06.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-03-07",
+    "img_file": "val/images/a01-020u-03-07.png",
+    "transcript": "Liberals",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-00",
+    "img_file": "val/images/a01-020u-04-00.png",
+    "transcript": "attending",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-01",
+    "img_file": "val/images/a01-020u-04-01.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-02",
+    "img_file": "val/images/a01-020u-04-02.png",
+    "transcript": "These",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-03",
+    "img_file": "val/images/a01-020u-04-03.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-04",
+    "img_file": "val/images/a01-020u-04-04.png",
+    "transcript": "do",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-05",
+    "img_file": "val/images/a01-020u-04-05.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-06",
+    "img_file": "val/images/a01-020u-04-06.png",
+    "transcript": "give",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-04-07",
+    "img_file": "val/images/a01-020u-04-07.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-00",
+    "img_file": "val/images/a01-020u-05-00.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-01",
+    "img_file": "val/images/a01-020u-05-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-02",
+    "img_file": "val/images/a01-020u-05-02.png",
+    "transcript": "overall",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-03",
+    "img_file": "val/images/a01-020u-05-03.png",
+    "transcript": "majority",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-04",
+    "img_file": "val/images/a01-020u-05-04.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-05-05",
+    "img_file": "val/images/a01-020u-05-05.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-00",
+    "img_file": "val/images/a01-020u-06-00.png",
+    "transcript": "seeking",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-01",
+    "img_file": "val/images/a01-020u-06-01.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-02",
+    "img_file": "val/images/a01-020u-06-02.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-03",
+    "img_file": "val/images/a01-020u-06-03.png",
+    "transcript": "delegates",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-04",
+    "img_file": "val/images/a01-020u-06-04.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-06-05",
+    "img_file": "val/images/a01-020u-06-05.png",
+    "transcript": "studying",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-00",
+    "img_file": "val/images/a01-020u-07-00.png",
+    "transcript": "them",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-01",
+    "img_file": "val/images/a01-020u-07-01.png",
+    "transcript": "today",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-02",
+    "img_file": "val/images/a01-020u-07-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-03",
+    "img_file": "val/images/a01-020u-07-03.png",
+    "transcript": "The",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-04",
+    "img_file": "val/images/a01-020u-07-04.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-05",
+    "img_file": "val/images/a01-020u-07-05.png",
+    "transcript": "will",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-07-06",
+    "img_file": "val/images/a01-020u-07-06.png",
+    "transcript": "meet",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-00",
+    "img_file": "val/images/a01-020u-08-00.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-01",
+    "img_file": "val/images/a01-020u-08-01.png",
+    "transcript": "discuss",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-02",
+    "img_file": "val/images/a01-020u-08-02.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-03",
+    "img_file": "val/images/a01-020u-08-03.png",
+    "transcript": "function",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-04",
+    "img_file": "val/images/a01-020u-08-04.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-05",
+    "img_file": "val/images/a01-020u-08-05.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-08-06",
+    "img_file": "val/images/a01-020u-08-06.png",
+    "transcript": "proposed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-09-00",
+    "img_file": "val/images/a01-020u-09-00.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-09-01",
+    "img_file": "val/images/a01-020u-09-01.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-09-02",
+    "img_file": "val/images/a01-020u-09-02.png",
+    "transcript": "Chiefs",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020u-09-03",
+    "img_file": "val/images/a01-020u-09-03.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-00",
+    "img_file": "val/images/a01-020x-00-00.png",
+    "transcript": "Mr.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-01",
+    "img_file": "val/images/a01-020x-00-01.png",
+    "transcript": "Macleod",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-02",
+    "img_file": "val/images/a01-020x-00-02.png",
+    "transcript": "went",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-03",
+    "img_file": "val/images/a01-020x-00-03.png",
+    "transcript": "on",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-04",
+    "img_file": "val/images/a01-020x-00-04.png",
+    "transcript": "with",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-05",
+    "img_file": "val/images/a01-020x-00-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-06",
+    "img_file": "val/images/a01-020x-00-06.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-00-07",
+    "img_file": "val/images/a01-020x-00-07.png",
+    "transcript": "at",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-00",
+    "img_file": "val/images/a01-020x-01-00.png",
+    "transcript": "Lancaster",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-01",
+    "img_file": "val/images/a01-020x-01-01.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-02",
+    "img_file": "val/images/a01-020x-01-02.png",
+    "transcript": "despite",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-03",
+    "img_file": "val/images/a01-020x-01-03.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-04",
+    "img_file": "val/images/a01-020x-01-04.png",
+    "transcript": "crisis",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-05",
+    "img_file": "val/images/a01-020x-01-05.png",
+    "transcript": "which",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-01-06",
+    "img_file": "val/images/a01-020x-01-06.png",
+    "transcript": "had",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-00",
+    "img_file": "val/images/a01-020x-02-00.png",
+    "transcript": "blown",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-01",
+    "img_file": "val/images/a01-020x-02-01.png",
+    "transcript": "up",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-02",
+    "img_file": "val/images/a01-020x-02-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-03",
+    "img_file": "val/images/a01-020x-02-03.png",
+    "transcript": "He",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-04",
+    "img_file": "val/images/a01-020x-02-04.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-05",
+    "img_file": "val/images/a01-020x-02-05.png",
+    "transcript": "now",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-06",
+    "img_file": "val/images/a01-020x-02-06.png",
+    "transcript": "revealed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-07",
+    "img_file": "val/images/a01-020x-02-07.png",
+    "transcript": "his",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-08",
+    "img_file": "val/images/a01-020x-02-08.png",
+    "transcript": "full",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-02-09",
+    "img_file": "val/images/a01-020x-02-09.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-00",
+    "img_file": "val/images/a01-020x-03-00.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-01",
+    "img_file": "val/images/a01-020x-03-01.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-02",
+    "img_file": "val/images/a01-020x-03-02.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-03",
+    "img_file": "val/images/a01-020x-03-03.png",
+    "transcript": "and",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-04",
+    "img_file": "val/images/a01-020x-03-04.png",
+    "transcript": "Liberals",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-05",
+    "img_file": "val/images/a01-020x-03-05.png",
+    "transcript": "attending",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-06",
+    "img_file": "val/images/a01-020x-03-06.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-03-07",
+    "img_file": "val/images/a01-020x-03-07.png",
+    "transcript": "These",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-00",
+    "img_file": "val/images/a01-020x-04-00.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-01",
+    "img_file": "val/images/a01-020x-04-01.png",
+    "transcript": "do",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-02",
+    "img_file": "val/images/a01-020x-04-02.png",
+    "transcript": "not",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-03",
+    "img_file": "val/images/a01-020x-04-03.png",
+    "transcript": "give",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-04",
+    "img_file": "val/images/a01-020x-04-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-05",
+    "img_file": "val/images/a01-020x-04-05.png",
+    "transcript": "Africans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-06",
+    "img_file": "val/images/a01-020x-04-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-07",
+    "img_file": "val/images/a01-020x-04-07.png",
+    "transcript": "overall",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-04-08",
+    "img_file": "val/images/a01-020x-04-08.png",
+    "transcript": "majo-",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-00",
+    "img_file": "val/images/a01-020x-05-00.png",
+    "transcript": "rity",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-01",
+    "img_file": "val/images/a01-020x-05-01.png",
+    "transcript": "they",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-02",
+    "img_file": "val/images/a01-020x-05-02.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-03",
+    "img_file": "val/images/a01-020x-05-03.png",
+    "transcript": "seeking",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-04",
+    "img_file": "val/images/a01-020x-05-04.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-05",
+    "img_file": "val/images/a01-020x-05-05.png",
+    "transcript": "African",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-06",
+    "img_file": "val/images/a01-020x-05-06.png",
+    "transcript": "delegates",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-05-07",
+    "img_file": "val/images/a01-020x-05-07.png",
+    "transcript": "are",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-00",
+    "img_file": "val/images/a01-020x-06-00.png",
+    "transcript": "studying",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-01",
+    "img_file": "val/images/a01-020x-06-01.png",
+    "transcript": "them",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-02",
+    "img_file": "val/images/a01-020x-06-02.png",
+    "transcript": "today",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-03",
+    "img_file": "val/images/a01-020x-06-03.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-04",
+    "img_file": "val/images/a01-020x-06-04.png",
+    "transcript": "The",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-05",
+    "img_file": "val/images/a01-020x-06-05.png",
+    "transcript": "conference",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-06",
+    "img_file": "val/images/a01-020x-06-06.png",
+    "transcript": "will",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-06-07",
+    "img_file": "val/images/a01-020x-06-07.png",
+    "transcript": "meet",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-00",
+    "img_file": "val/images/a01-020x-07-00.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-01",
+    "img_file": "val/images/a01-020x-07-01.png",
+    "transcript": "discuss",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-02",
+    "img_file": "val/images/a01-020x-07-02.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-03",
+    "img_file": "val/images/a01-020x-07-03.png",
+    "transcript": "function",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-04",
+    "img_file": "val/images/a01-020x-07-04.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-05",
+    "img_file": "val/images/a01-020x-07-05.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-06",
+    "img_file": "val/images/a01-020x-07-06.png",
+    "transcript": "proposed",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-07-07",
+    "img_file": "val/images/a01-020x-07-07.png",
+    "transcript": "House",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-08-00",
+    "img_file": "val/images/a01-020x-08-00.png",
+    "transcript": "of",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-08-01",
+    "img_file": "val/images/a01-020x-08-01.png",
+    "transcript": "Chiefs",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a01-020x-08-02",
+    "img_file": "val/images/a01-020x-08-02.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-00",
+    "img_file": "val/images/a02-000-00-00.png",
+    "transcript": "MR.",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-01",
+    "img_file": "val/images/a02-000-00-01.png",
+    "transcript": "Macmillan",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-02",
+    "img_file": "val/images/a02-000-00-02.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-03",
+    "img_file": "val/images/a02-000-00-03.png",
+    "transcript": "picked",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-04",
+    "img_file": "val/images/a02-000-00-04.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-05",
+    "img_file": "val/images/a02-000-00-05.png",
+    "transcript": "strong",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-06",
+    "img_file": "val/images/a02-000-00-06.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-07",
+    "img_file": "val/images/a02-000-00-07.png",
+    "transcript": "brains",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-08",
+    "img_file": "val/images/a02-000-00-08.png",
+    "transcript": "trust",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-00-09",
+    "img_file": "val/images/a02-000-00-09.png",
+    "transcript": "\"",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-00",
+    "img_file": "val/images/a02-000-01-00.png",
+    "transcript": "team",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-01",
+    "img_file": "val/images/a02-000-01-01.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-02",
+    "img_file": "val/images/a02-000-01-02.png",
+    "transcript": "negotiate",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-03",
+    "img_file": "val/images/a02-000-01-03.png",
+    "transcript": "terms",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-04",
+    "img_file": "val/images/a02-000-01-04.png",
+    "transcript": "for",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-05",
+    "img_file": "val/images/a02-000-01-05.png",
+    "transcript": "joining",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-06",
+    "img_file": "val/images/a02-000-01-06.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-07",
+    "img_file": "val/images/a02-000-01-07.png",
+    "transcript": "Common",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-08",
+    "img_file": "val/images/a02-000-01-08.png",
+    "transcript": "Market",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-01-09",
+    "img_file": "val/images/a02-000-01-09.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-00",
+    "img_file": "val/images/a02-000-02-00.png",
+    "transcript": "And",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-01",
+    "img_file": "val/images/a02-000-02-01.png",
+    "transcript": "he",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-02",
+    "img_file": "val/images/a02-000-02-02.png",
+    "transcript": "has",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-03",
+    "img_file": "val/images/a02-000-02-03.png",
+    "transcript": "abandoned",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-04",
+    "img_file": "val/images/a02-000-02-04.png",
+    "transcript": "plans",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-05",
+    "img_file": "val/images/a02-000-02-05.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-06",
+    "img_file": "val/images/a02-000-02-06.png",
+    "transcript": "visit",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-07",
+    "img_file": "val/images/a02-000-02-07.png",
+    "transcript": "President",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-02-08",
+    "img_file": "val/images/a02-000-02-08.png",
+    "transcript": "de",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-00",
+    "img_file": "val/images/a02-000-03-00.png",
+    "transcript": "Gaulle",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-01",
+    "img_file": "val/images/a02-000-03-01.png",
+    "transcript": "this",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-02",
+    "img_file": "val/images/a02-000-03-02.png",
+    "transcript": "month",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-03",
+    "img_file": "val/images/a02-000-03-03.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-04",
+    "img_file": "val/images/a02-000-03-04.png",
+    "transcript": "smooth",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-05",
+    "img_file": "val/images/a02-000-03-05.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-06",
+    "img_file": "val/images/a02-000-03-06.png",
+    "transcript": "way",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-07",
+    "img_file": "val/images/a02-000-03-07.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-03-08",
+    "img_file": "val/images/a02-000-03-08.png",
+    "transcript": "General",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-00",
+    "img_file": "val/images/a02-000-04-00.png",
+    "transcript": "de",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-01",
+    "img_file": "val/images/a02-000-04-01.png",
+    "transcript": "Gaulle's",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-02",
+    "img_file": "val/images/a02-000-04-02.png",
+    "transcript": "official",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-03",
+    "img_file": "val/images/a02-000-04-03.png",
+    "transcript": "welcome",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-04",
+    "img_file": "val/images/a02-000-04-04.png",
+    "transcript": "last",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-04-05",
+    "img_file": "val/images/a02-000-04-05.png",
+    "transcript": "week",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-00",
+    "img_file": "val/images/a02-000-05-00.png",
+    "transcript": "to",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-01",
+    "img_file": "val/images/a02-000-05-01.png",
+    "transcript": "Britain's",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-02",
+    "img_file": "val/images/a02-000-05-02.png",
+    "transcript": "moves",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-03",
+    "img_file": "val/images/a02-000-05-03.png",
+    "transcript": "towards",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-04",
+    "img_file": "val/images/a02-000-05-04.png",
+    "transcript": "the",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-05",
+    "img_file": "val/images/a02-000-05-05.png",
+    "transcript": "Six",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-05-06",
+    "img_file": "val/images/a02-000-05-06.png",
+    "transcript": "was",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-00",
+    "img_file": "val/images/a02-000-06-00.png",
+    "transcript": "taken",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-01",
+    "img_file": "val/images/a02-000-06-01.png",
+    "transcript": "as",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-02",
+    "img_file": "val/images/a02-000-06-02.png",
+    "transcript": "a",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-03",
+    "img_file": "val/images/a02-000-06-03.png",
+    "transcript": "friendly",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-04",
+    "img_file": "val/images/a02-000-06-04.png",
+    "transcript": "gesture",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-05",
+    "img_file": "val/images/a02-000-06-05.png",
+    "transcript": "in",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-06",
+    "img_file": "val/images/a02-000-06-06.png",
+    "transcript": "Whitehall",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-06-07",
+    "img_file": "val/images/a02-000-06-07.png",
+    "transcript": ",",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-00",
+    "img_file": "val/images/a02-000-07-00.png",
+    "transcript": "but",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-01",
+    "img_file": "val/images/a02-000-07-01.png",
+    "transcript": "no",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-02",
+    "img_file": "val/images/a02-000-07-02.png",
+    "transcript": "more",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-03",
+    "img_file": "val/images/a02-000-07-03.png",
+    "transcript": "than",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-04",
+    "img_file": "val/images/a02-000-07-04.png",
+    "transcript": "that",
+    "width": 384,
+    "height": 32
+  },
+  {
+    "id": "a02-000-07-05",
+    "img_file": "val/images/a02-000-07-05.png",
+    "transcript": ".",
+    "width": 384,
+    "height": 32
+  }
+]

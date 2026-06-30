@@ -1,0 +1,17 @@
+torch>=2.9.0
+torchvision>=0.20.0
+transformers>=4.40.0
+datasets>=2.18.0
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+albumentations>=1.3.1
+tensorboard>=2.14.0
+tqdm>=4.66.0
+editdistance>=0.6.3
+streamlit>=1.32.0
+matplotlib>=3.7.2
+scipy>=1.11.0
+accelerate>=0.27.0
+sentencepiece>=0.1.99
+pandas>=2.0.0
