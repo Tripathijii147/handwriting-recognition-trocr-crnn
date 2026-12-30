@@ -49,3 +49,6 @@ Thumbs.db
 .env
 *.key
 config_secret.py
+
+data/processed/
+sample.png

@@ -50,3 +50,8 @@ python src/inference.py --image path/to/image.png
 ## Author
 **Saket Tripathi** | ML Intern, IIT Roorkee
 [LinkedIn](https://linkedin.com/in/saket-tripathi-178819286) | [GitHub](https://github.com/Tripathijii147)
+
+## Web demo
+`demo/app.py` reads a page of handwriting using the pretrained `microsoft/trocr-base-handwritten` model, with custom line segmentation. It is separate from the fine-tuned models and results above.
+
+Run: `streamlit run demo/app.py`
